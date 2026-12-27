@@ -4,7 +4,7 @@ from . import params as p
 from .corner import parts, steer, STEERED
 
 COL = {"upright": "orange", "motor_cap": "dark", "rim": "light", "drive_plate": "orange",
-       "tire": "black", "motor": "metal", "bearing": "metal", "bench_fork": "yellow"}
+       "tire": "black", "motor": "metal", "bushing": "green", "bench_fork": "yellow"}
 
 
 def rod(a, b, d):

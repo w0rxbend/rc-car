@@ -10,9 +10,10 @@
 | Battery | 4x 18650 Li-ion (NCR18650B), 4S | Decided |
 | MCU | ESP32-S3, 44-pin dev board | Decided |
 | Motor drivers | 2x DRV8833 | Decided |
+| Construction | Every mechanical part 3D printed; only motors, electronics, battery, wiring and screws bought | Decided |
 | Style | Exposed-chassis off-road buggy | Decided |
 | Motor version | 6 V, 300 rpm | Assumed |
-| Suspension | Double wishbone with coil shocks | Assumed |
+| Suspension | Double wishbone with printed shocks and springs | Assumed |
 | Wheels | 80 mm outside diameter | Assumed |
 | Radio | ESP-NOW with an ESP32 handheld controller | Assumed |
 | Tools | CadQuery, ESP-IDF | Assumed |
@@ -68,4 +69,4 @@ Motors use all 8 LEDC channels, so the servo runs from MCPWM. Avoid 0, 3, 45, 46
 - Motor: label, body, gearbox, shaft length and D-flat, terminal resistance
 - Battery holder: series or parallel, outer dimensions
 - Printer: bed size, hole tolerance, TPU support
-- Servo and shocks: model and dimensions
+- Servo: model and dimensions

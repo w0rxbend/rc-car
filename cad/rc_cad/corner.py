@@ -1,4 +1,4 @@
-"""Printable wheel corner: motor inside the wheel, bearing carries the load."""
+"""Printable wheel corner: motor inside the wheel, bushing carries the load."""
 import cadquery as cq
 from . import params as p
 
@@ -35,6 +35,17 @@ def motor():
 
 def bearing():
     return cyl(p.BRG_OD, p.BRG_Y0, p.BRG_Y1).cut(cyl(p.BRG_ID, p.BRG_Y0, p.BRG_Y1))
+
+
+def bushing():
+    """Printed plain bearing, same envelope as the 6704.
+
+    The core is clamped to the upright; the wheel slides on the outer surface.
+    """
+    c = p.BUSH_SIDE_CLEAR
+    body = cyl(p.SHOULDER_D, p.BRG_Y0, p.BRG_Y1)
+    body = body.union(cyl(p.BRG_OD + p.SEAT_CLEAR - p.BUSH_RUN_CLEAR, p.BRG_Y0 + c, p.BRG_Y1 - c))
+    return body.cut(cyl(p.BRG_ID + 0.05, p.BRG_Y0, p.BRG_Y1))
 
 
 def upright():
@@ -147,10 +158,10 @@ def bench_fork():
     return body
 
 
-PRINTED = {"upright": upright, "motor_cap": motor_cap, "rim": rim,
+PRINTED = {"upright": upright, "bushing": bushing, "motor_cap": motor_cap, "rim": rim,
            "drive_plate": drive_plate, "tire": tire, "bench_fork": bench_fork}
-BOUGHT = {"motor": motor, "bearing": bearing}
-STEERED = ("upright", "motor_cap", "rim", "drive_plate", "tire", "motor", "bearing")
+BOUGHT = {"motor": motor}      # bearing() is an optional swap for the bushing
+STEERED = ("upright", "motor_cap", "rim", "drive_plate", "tire", "motor", "bushing")
 
 
 def parts():

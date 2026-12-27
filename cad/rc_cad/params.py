@@ -18,6 +18,8 @@ BRG_ID, BRG_OD, BRG_W = 20.0, 27.0, 4.0
 BRG_Y0 = 0.0            # inboard face
 BRG_Y1 = BRG_Y0 + BRG_W
 SEAT_CLEAR = 0.05       # tune to your printer
+BUSH_RUN_CLEAR = 0.3    # printed bushing: running clearance on diameter
+BUSH_SIDE_CLEAR = 0.15  # printed bushing: gap to the wheel on each face
 
 # --- Upright / motor holder ---
 SHOULDER_D = 22.0

@@ -43,6 +43,12 @@ def test_wheel_spins_clear_of_upright(parts):
             assert overlap(turned, parts["motor_cap"]) < 0.05
 
 
+def test_ball_bearing_is_a_drop_in_swap(parts):
+    b = corner.bearing()
+    for n in ("upright", "motor_cap", "rim", "drive_plate"):
+        assert overlap(b, parts[n]) < 0.05
+
+
 def test_upright_fits_both_sides(parts):
     u = parts["upright"]
     flipped = u.mirror("XY")

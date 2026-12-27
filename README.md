@@ -1,6 +1,6 @@
 # RC car
 
-A 3D-printed 4WD off-road buggy with a motor inside each wheel, servo steering and a software differential.
+A fully 3D-printed 4WD off-road buggy with a motor inside each wheel, servo steering and a software differential.
 
 **Status:** early proof of concept. Nothing has been printed or tested yet.
 
