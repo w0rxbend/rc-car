@@ -4,3 +4,4 @@ __pycache__/
 build/
 sdkconfig.old
 .DS_Store
+viewer/model.js
