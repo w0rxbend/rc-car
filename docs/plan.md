@@ -16,8 +16,8 @@
 | Motor version | N20, 6 V, 300 rpm, no encoder | Decided |
 | Suspension | Double wishbone with printed TPU shocks | Modelled |
 | Wheels | 100 x 44 mm crawler tires (88 x 40 mm fallback), 250 mm wheelbase, 210 mm track | Modelled |
-| Radio | ESP-NOW with an ESP32 handheld controller | Assumed |
-| Tools | CadQuery, ESP-IDF | Assumed |
+| Radio | Bluetooth LE HID gamepad (GuliKit KK2 Pro; ESP-NOW optional) | Decided |
+| Tools | CadQuery, PlatformIO (ESP32-S3) + CMake host harness | Decided |
 
 The full design, with loads, joints and risks, is in [`design/spec.md`](design/spec.md).
 

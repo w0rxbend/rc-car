@@ -2,6 +2,7 @@
 __pycache__/
 .pytest_cache/
 build/
+.pio/
 sdkconfig.old
 .DS_Store
 viewer/model.js

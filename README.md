@@ -3,7 +3,7 @@
 A 3D-printed 4WD off-road buggy with a motor inside each wheel, TPU shock absorbers, servo steering and a software
 differential. Only motors, electronics, battery, wiring and screws are bought.
 
-**Status:** the whole car is modelled and checked in CAD. **Nothing has been printed or tested yet**, and there is no firmware.
+**Status:** the whole car is modelled and checked in CAD, and the ESP32-S3 firmware (with a programmable 4WD differential) plus host test harness compile and pass offline tests. **Nothing has been printed or bench-tested on hardware yet.**
 
 ![Car](docs/img/car_hero.png)
 
@@ -23,7 +23,7 @@ differential. Only motors, electronics, battery, wiring and screws are bought.
 |---|---|
 | [`cad/`](cad/) | Parametric CadQuery models and geometry tests |
 | [`viewer/`](viewer/) | Interactive 3D viewer: run `uv run python -m rc_cad.web` in `cad/`, then open `viewer/index.html` |
-| [`firmware/`](firmware/) | ESP32-S3 firmware for the car and handheld controller (not started) |
-| [`harness/`](harness/) | Host and bench tests (not started) |
+| [`firmware/`](firmware/) | ESP32-S3 PlatformIO firmware for the car and handheld controller, plus shared C++17 `rc_control` library |
+| [`harness/`](harness/) | Native C++17 unit tests and offline differential simulator (`rc_diff_sim`) |
 | [`docs/plan.md`](docs/plan.md) | Decisions, electronics, pin map, milestones |
 | [`docs/design/spec.md`](docs/design/spec.md) | Mechanical design: joints, suspension, loads, assembly, risks |

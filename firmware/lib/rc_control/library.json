@@ -1,0 +1,9 @@
+{
+  "name": "rc_control",
+  "version": "1.0.0",
+  "description": "Shared plain C++17 kinematics, programmable 4WD differential, safety, and ESP-NOW protocol library for RC-car",
+  "build": {
+    "includeDir": "include",
+    "srcDir": "src"
+  }
+}
