@@ -2,7 +2,9 @@
 __pycache__/
 .pytest_cache/
 build/
+# Print files are kept in the repo; the full-car STEP only as a zip.
+!cad/build/
+cad/build/car.step
 .pio/
 sdkconfig.old
 .DS_Store
-viewer/model.js

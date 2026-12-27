@@ -22,7 +22,8 @@ differential. Only motors, electronics, battery, wiring and screws are bought.
 | Folder | Contents |
 |---|---|
 | [`cad/`](cad/) | Parametric CadQuery models and geometry tests |
-| [`viewer/`](viewer/) | Interactive 3D viewer: run `uv run python -m rc_cad.web` in `cad/`, then open `viewer/index.html` |
+| [`cad/build/`](cad/build/) | STL print files and STEP models. Print the `coupon_*` test pieces first |
+| [`viewer/`](viewer/) | Interactive 3D viewer: open `viewer/index.html`. After CAD changes, run `uv run python -m rc_cad.web` in `cad/` |
 | [`firmware/`](firmware/) | ESP32-S3 PlatformIO firmware for the car and handheld controller, plus shared C++17 `rc_control` library |
 | [`harness/`](harness/) | Native C++17 unit tests and offline differential simulator (`rc_diff_sim`) |
 | [`docs/plan.md`](docs/plan.md) | Decisions, electronics, pin map, milestones |
